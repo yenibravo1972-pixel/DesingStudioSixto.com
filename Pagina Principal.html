@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Design Studio Sixto</title>
+  <link rel="icon" type="imagen/png" href="Imagenes/Logo Letras.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <header>
+      <div class="brand">
+        <div class="logo">
+          <a href="Pagina Principal.html">
+            <img src="Imagenes/Logo Letras.png" alt="Logo">
+          </a>
+        </div>
+        <div>
+          <div class="title">Design Studio</div>
+          <div class="small">Sixto</div>
+        </div>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="Pagina Principal.html" >Inicio</a></li>
+          <li><a href="mision.html">Misión y Visión</a></li>
+          <li><a href="Sobre mi.html" >Sobre mi</a></li>
+          <li><a href="galeria.html" >Galería</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+
+      <section class="hero">
+        <div>
+          <h1>Bienvenido a Desing Studio Sixto</h1>
+          <p>Bienvenido a mi espacio creativo. Soy Sixto Gabriel Chuquirima Bravo, un diseñador gráfico joven con pasión por transformar ideas en proyectos visuales llenos de estilo y energía. 
+            Aquí encontrarás mis trabajos en diseño, flyers, videos y contenido publicitario, todos creados con dedicación,
+            creatividad y un toque personal inspirado en la música, el deporte y el arte.
+            Este sitio es el reflejo de lo que soy y de todo lo que puedo crear para ti.</p>
+
+          <div class="botones">
+            <a href="Sobre mi.html" target="_blank" class="btn1">Sobre mi</a>
+            <a href="contacto.html" target="_blank" class="btn2">Contacto</a>
+          </div>
+        </div>
+
+        <aside>
+          <div class="card">
+            <div class="subtema">Horario de atención</div>
+            <br>
+            <div class="small">Lun-Vie: 14:00 - 17:00</div>
+            <div class="separador"></div>
+            </div>
+        </aside>
+      </section>
+<div class="imagen-inicio">
+    <img src="Imagenes/LOGO DSS.png" alt="Imagen decorativa del emprendimiento">
+</div>
+    </main>
+
+    <footer>
+      <p>© <span id="anio"></span> Desing Studio</p>
+    </footer>
+
+  </div>
+
+<script>
+  document.getElementById("anio").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
